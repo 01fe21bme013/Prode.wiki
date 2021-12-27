@@ -1,17 +1,10 @@
-                              TEAM MEMBERS 
+## TEAM MEMBERS NAME
 
-1.Name:- Hrishikesh 
-Address:- Dharwad Karnataka
-Hobbies:- sports
+|Sl.No|Nmae|Address|Hobbies|Image|
+|-----|----|-------|-------|-----|
+|1|Hrishikesh|Dharwad Karnataka|Sports|
+|2|Prateek P G|Hubli Karnataka|Sports|
+|3|Meghana P|Hubli Karnataka|Exploring new things|
+|4|Supriya N|Dharwad Karnataka|Cricket,Kpop|
 
-2.Name:- Prateek P G
-Address:- Hubli Karnataka
-Hobbies:- Sports
 
-3.Name:- Meghana P
-Address:- Hubli Karnataka
-Hubbies:- Exploring new things
-
-4. Name:-Supriya N
-Address:- Dharwad Karnataka
-Hobbies:- Cricket
